@@ -1,0 +1,43 @@
+{
+  "name": "@stackroll/mcp",
+  "version": "0.1.0",
+  "description": "MCP server for Stackroll — 100 fresh remote SWE jobs every day, queryable by any MCP-capable AI agent.",
+  "license": "MIT",
+  "type": "module",
+  "bin": "dist/index.js",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "stackroll",
+    "jobs",
+    "hiring",
+    "remote"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paolordls/stackroll-mcp.git"
+  },
+  "homepage": "https://stackroll.dev/mcp",
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "start": "node dist/index.js",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.3.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
